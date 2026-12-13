@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>工作流候选研究｜资产实验室</title><style>*{box-sizing:border-box}body{margin:0;background:#f7f8fa;color:#172333;font:16px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}header{background:#fff;border-bottom:1px solid #e0e6ed;position:sticky;top:0;z-index:2}nav{max-width:1040px;margin:auto;padding:14px 24px;display:flex;gap:24px;align-items:center;overflow:auto;white-space:nowrap}nav a{font-size:14px;text-decoration:none;color:#42556c}nav a:first-child{font-weight:750;color:#142337;margin-right:auto}main{background:#fff;max-width:1040px;margin:36px auto;padding:48px 64px;border:1px solid #e8ebef;border-radius:20px}h1,h2,h3{line-height:1.3;letter-spacing:-.025em;color:#101d30}h1{font-size:clamp(30px,5vw,48px)}h2{margin-top:2.3em;border-bottom:1px solid #e7ecf1;padding-bottom:.3em;font-size:28px}h3{margin-top:1.8em}p,li{color:#3f4f61}a{color:#1767ae;overflow-wrap:anywhere}blockquote{border-left:4px solid #4785c9;margin:24px 0;padding:3px 20px;background:#f3f8ff}pre{background:#13243a;color:#e4f1ff;padding:20px;overflow:auto;border-radius:12px;font-size:13px;line-height:1.6}code{overflow-wrap:anywhere}pre code{overflow-wrap:normal}table{display:block;overflow-x:auto;border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #e5ebf2;padding:10px 13px;text-align:left;vertical-align:top;min-width:110px}th{background:#f4f7fa;color:#172333}hr{border:0;border-top:1px solid #e5ebf2}footer{max-width:1040px;margin:30px auto;padding:0 24px 50px;color:#687b90;font-size:13px}@media(max-width:640px){main{margin:0;border:0;border-radius:0;padding:26px 20px}nav{gap:16px;padding:12px 16px}body{font-size:15px}h2{font-size:24px}}</style></head><body><header><nav aria-label="文档导航"><a href="./index.html">◈ 资产实验室</a><a href="./report.html">深度分析</a><a href="./workflows.html">工作流研究</a><a href="./qa.html">对标与验收</a><a href="./workflows.md">下载 Markdown</a></nav></header><main><h1>游戏 UX 组件包：工作台候选与证据</h1>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>工作流候选研究｜资产实验室</title><style>*{box-sizing:border-box}body{margin:0;background:#f7f8fa;color:#172333;font:16px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}header{background:#fff;border-bottom:1px solid #e0e6ed;position:sticky;top:0;z-index:2}nav{max-width:1040px;margin:auto;padding:14px 24px;display:flex;gap:24px;align-items:center;overflow:auto;white-space:nowrap}nav a{font-size:14px;text-decoration:none;color:#42556c}nav a:first-child{font-weight:750;color:#142337;margin-right:auto}main{background:#fff;max-width:1040px;margin:36px auto;padding:48px 64px;border:1px solid #e8ebef;border-radius:20px}h1,h2,h3{line-height:1.3;letter-spacing:-.025em;color:#101d30}h1{font-size:clamp(30px,5vw,48px)}h2{margin-top:2.3em;border-bottom:1px solid #e7ecf1;padding-bottom:.3em;font-size:28px}h3{margin-top:1.8em}p,li{color:#3f4f61}a{color:#1767ae;overflow-wrap:anywhere}img{max-width:100%;height:auto;border-radius:12px}blockquote{border-left:4px solid #4785c9;margin:24px 0;padding:3px 20px;background:#f3f8ff}pre{background:#13243a;color:#e4f1ff;padding:20px;overflow:auto;border-radius:12px;font-size:13px;line-height:1.6}code{overflow-wrap:anywhere}pre code{overflow-wrap:normal}table{display:block;overflow-x:auto;border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #e5ebf2;padding:10px 13px;text-align:left;vertical-align:top;min-width:110px}th{background:#f4f7fa;color:#172333}hr{border:0;border-top:1px solid #e5ebf2}footer{max-width:1040px;margin:30px auto;padding:0 24px 50px;color:#687b90;font-size:13px}@media(max-width:640px){main{margin:0;border:0;border-radius:0;padding:26px 20px}nav{gap:16px;padding:12px 16px}body{font-size:15px}h2{font-size:24px}}</style></head><body><header><nav aria-label="文档导航"><a href="./index.html">◈ 资产实验室</a><a href="./report.html">深度分析</a><a href="./workflows.html">工作流研究</a><a href="./qa.html">对标与验收</a><a href="./workflows.md">下载 Markdown</a></nav></header><main><h1>游戏 UX 组件包：工作台候选与证据</h1>
 
 <p>调查时间：2026-12-13，中国标准时间。统一模型输入：“请为独立游戏开发者设计一个可授权游戏设置菜单组件包的交付清单。只输出：1. 4种组件及各自正常、禁用、聚焦、错误状态；2. 可编辑文件和使用说明；3. 两项可测试验收；4. 授权风险。不要使用任何现有游戏IP。” 业务最终产物另需可编辑 Figma 文件、组件状态说明、来源/许可记录以及实际用户接入观察；文字清单不是最终商品。手工验收：逐一检查状态及命名、Figma 原文件可编辑、第三方素材和字体的许可与来源、禁用态和键盘交互；再由潜在买家检查是否能在自己的设计文件复用。</p>
 
@@ -31,101 +31,192 @@
 <li>Cerno-AI/Cerno-Agentic-Local-Deep-Research — 93</li>
 </ol>
 
-<p>原榜反映的是该查询下受欢迎程度，含记忆库、移动设备自动化和知识库等不适配项，<strong>不等于 20 个业务合格工具</strong>。辅以 <code>design templates figma</code> 和 <code>design system figma tokens</code>，并按仓库 README 的功能说明补充已知主流候选。以下只列已检查一手 README 的 10 个，距离 20 仍差 10；不是全网穷尽。由于只核查 README，分数是研究者的<strong>初筛判断，不是实测排名</strong>，且证据缺失按低分处理。</p>
+<p>原榜反映的是该查询下受欢迎程度，含记忆库、移动设备自动化和知识库等不适配项，<strong>不等于 20 个业务合格工具</strong>。辅以 <code>design templates figma</code> 和 <code>design system figma tokens</code>，并按仓库 README 的功能说明补充已知主流候选。以下列出 20 个已检查一手 README 的候选，并包含需要编程的框架及历史项目；并非均为开箱即用工作台，也不是全网穷尽。由于只核查 README，分数是研究者的<strong>初筛判断，不是实测排名</strong>，且证据缺失按低分处理。</p>
 
 <p>评分口径：业务适配 40（是否可支撑需求、素材、规范及交付步骤）；本地/远程协同 30（部署形态、模型接入及组合可能）；追踪恢复 20（日志、人工门、重跑等文档线索）；维护与许可 10（许可证清晰度和维护状态）。分数不是 40/30/20/10 的精确实测，未知能力不直接判作不存在；没有实际试跑。仓库特性、许可和星数可能变化。</p>
 
 <table>
 <thead>
 <tr>
-  <th>参考排名</th>
+  <th>排名</th>
   <th>项目</th>
-  <th>适配/协同/追踪/维护</th>
+  <th>适配 / 协同 / 追踪 / 维护</th>
   <th style="text-align:right;">总分</th>
+  <th style="text-align:right;">Stars（同分参考）</th>
   <th>证据限制</th>
 </tr>
 </thead>
 <tbody>
 <tr>
   <td>1</td>
-  <td>LoopForge</td>
+  <td><a href="https://github.com/Tencent/LoopForge">LoopForge</a></td>
   <td>29 / 24 / 17 / 8</td>
   <td style="text-align:right;">78</td>
-  <td>设计软件整合未证实；README 提到人工门及节点重跑</td>
+  <td style="text-align:right;">6668</td>
+  <td>人工门和节点重跑；设计工具集成待证</td>
 </tr>
 <tr>
   <td>2</td>
-  <td>Ekko Studio</td>
-  <td>29 / 25 / 15 / 7</td>
+  <td><a href="https://github.com/LibreChat-AI/LibreChat">LibreChat</a></td>
+  <td>28 / 25 / 15 / 8</td>
   <td style="text-align:right;">76</td>
-  <td>组件生成与失败恢复待验证</td>
+  <td style="text-align:right;">48155</td>
+  <td>自托管模型与代理入口；Figma 待接</td>
 </tr>
 <tr>
   <td>3</td>
-  <td>Langflow</td>
-  <td>29 / 24 / 13 / 9</td>
-  <td style="text-align:right;">75</td>
-  <td>可视化多智能体；失败恢复待验证</td>
+  <td><a href="https://github.com/EKKOLearnAI/ekko-studio">Ekko Studio</a></td>
+  <td>29 / 25 / 15 / 7</td>
+  <td style="text-align:right;">76</td>
+  <td style="text-align:right;">11978</td>
+  <td>桌面多代理；本机 Node 版本不满足</td>
 </tr>
 <tr>
   <td>4</td>
-  <td>Dify</td>
-  <td>29 / 24 / 13 / 7</td>
-  <td style="text-align:right;">73</td>
-  <td>可视化与跟踪；授权附加条件需查；失败恢复待验证</td>
+  <td><a href="https://github.com/langflow-ai/langflow">Langflow</a></td>
+  <td>29 / 24 / 13 / 9</td>
+  <td style="text-align:right;">75</td>
+  <td style="text-align:right;">157246</td>
+  <td>可视化工作流；故障恢复待验</td>
 </tr>
 <tr>
   <td>5</td>
-  <td>n8n</td>
-  <td>28 / 23 / 14 / 6</td>
-  <td style="text-align:right;">71</td>
-  <td>工作流与人工审批；授权有限制</td>
+  <td><a href="https://github.com/langchain-ai/langgraph">LangGraph</a></td>
+  <td>28 / 21 / 16 / 9</td>
+  <td style="text-align:right;">74</td>
+  <td style="text-align:right;">46257</td>
+  <td>状态与持久化框架；需编程</td>
 </tr>
 <tr>
   <td>6</td>
-  <td>Cline</td>
-  <td>27 / 24 / 12 / 8</td>
-  <td style="text-align:right;">71</td>
-  <td>本地远程模型与 checkpoint；完整可编辑组件包未证实</td>
+  <td><a href="https://github.com/langgenius/dify">Dify</a></td>
+  <td>29 / 24 / 13 / 7</td>
+  <td style="text-align:right;">73</td>
+  <td style="text-align:right;">162954</td>
+  <td>可视化工作流；商用附加条件需核对</td>
 </tr>
 <tr>
   <td>7</td>
-  <td>Flowise</td>
-  <td>28 / 23 / 11 / 7</td>
-  <td style="text-align:right;">69</td>
-  <td>可视化；具体模型交接和恢复待验证</td>
+  <td><a href="https://github.com/n8n-io/n8n">n8n</a></td>
+  <td>28 / 23 / 14 / 6</td>
+  <td style="text-align:right;">71</td>
+  <td style="text-align:right;">214004</td>
+  <td>自动化与人工审批；许可限制需核对</td>
 </tr>
 <tr>
   <td>8</td>
-  <td>AnythingLLM</td>
-  <td>25 / 24 / 9 / 9</td>
-  <td style="text-align:right;">67</td>
-  <td>本地桌面与模型选择；跨 agent 和恢复待验证</td>
+  <td><a href="https://github.com/OpenHands/OpenHands">OpenHands Agent Canvas</a></td>
+  <td>26 / 24 / 13 / 8</td>
+  <td style="text-align:right;">71</td>
+  <td style="text-align:right;">95452</td>
+  <td>代码代理；容器访问范围需隔离</td>
 </tr>
 <tr>
   <td>9</td>
-  <td>ComfyUI</td>
-  <td>24 / 20 / 13 / 8</td>
-  <td style="text-align:right;">65</td>
-  <td>适合素材生成；不能据此视为 Figma 可编辑组件</td>
+  <td><a href="https://github.com/lobehub/lobehub">LobeHub</a></td>
+  <td>29 / 24 / 12 / 6</td>
+  <td style="text-align:right;">71</td>
+  <td style="text-align:right;">86632</td>
+  <td>多代理协作；Figma 交付待测</td>
 </tr>
 <tr>
   <td>10</td>
-  <td>AutoGen Studio</td>
+  <td><a href="https://github.com/cline/cline">Cline</a></td>
+  <td>27 / 24 / 12 / 8</td>
+  <td style="text-align:right;">71</td>
+  <td style="text-align:right;">72218</td>
+  <td>模型辅助编码与人工审阅；Figma 待接</td>
+</tr>
+<tr>
+  <td>11</td>
+  <td><a href="https://github.com/crewAIInc/crewAI">CrewAI</a></td>
+  <td>27 / 21 / 12 / 9</td>
+  <td style="text-align:right;">69</td>
+  <td style="text-align:right;">61814</td>
+  <td>角色与任务框架；非现成设计工作台</td>
+</tr>
+<tr>
+  <td>12</td>
+  <td><a href="https://github.com/FlowiseAI/Flowise">Flowise</a></td>
+  <td>28 / 23 / 11 / 7</td>
+  <td style="text-align:right;">69</td>
+  <td style="text-align:right;">55614</td>
+  <td>可视化流程；模型交接待测</td>
+</tr>
+<tr>
+  <td>13</td>
+  <td><a href="https://github.com/agent0ai/agent-zero">Agent Zero</a></td>
+  <td>26 / 23 / 12 / 8</td>
+  <td style="text-align:right;">69</td>
+  <td style="text-align:right;">20113</td>
+  <td>自托管代理；文件访问权限需限制</td>
+</tr>
+<tr>
+  <td>14</td>
+  <td><a href="https://github.com/Mintplex-Labs/anything-llm">AnythingLLM</a></td>
+  <td>25 / 24 / 9 / 9</td>
+  <td style="text-align:right;">67</td>
+  <td style="text-align:right;">69167</td>
+  <td>桌面模型入口；多代理恢复待测</td>
+</tr>
+<tr>
+  <td>15</td>
+  <td><a href="https://github.com/deepset-ai/haystack">Haystack</a></td>
+  <td>25 / 22 / 12 / 8</td>
+  <td style="text-align:right;">67</td>
+  <td style="text-align:right;">27215</td>
+  <td>模型与处理管线框架；需开发</td>
+</tr>
+<tr>
+  <td>16</td>
+  <td><a href="https://github.com/Comfy-Org/ComfyUI">ComfyUI</a></td>
+  <td>24 / 20 / 13 / 8</td>
+  <td style="text-align:right;">65</td>
+  <td style="text-align:right;">151110</td>
+  <td>视觉素材；图片不是可编辑组件</td>
+</tr>
+<tr>
+  <td>17</td>
+  <td><a href="https://github.com/open-webui/open-webui">Open WebUI</a></td>
+  <td>25 / 24 / 9 / 6</td>
+  <td style="text-align:right;">64</td>
+  <td style="text-align:right;">160938</td>
+  <td>本地与云模型入口；自动交接待测</td>
+</tr>
+<tr>
+  <td>18</td>
+  <td><a href="https://github.com/artokun/comfyui-mcp">comfyui-mcp</a></td>
+  <td>24 / 22 / 10 / 8</td>
+  <td style="text-align:right;">64</td>
+  <td style="text-align:right;">1009</td>
+  <td>连接 ComfyUI；需另有模型和客户端</td>
+</tr>
+<tr>
+  <td>19</td>
+  <td><a href="https://github.com/microsoft/semantic-kernel">Semantic Kernel</a></td>
+  <td>24 / 22 / 11 / 6</td>
+  <td style="text-align:right;">63</td>
+  <td style="text-align:right;">28874</td>
+  <td>多代理 SDK；后继方向需评估</td>
+</tr>
+<tr>
+  <td>20</td>
+  <td><a href="https://github.com/microsoft/autogen">AutoGen Studio</a></td>
   <td>25 / 20 / 11 / 2</td>
   <td style="text-align:right;">58</td>
-  <td>已归档、由 Microsoft Agent Framework 继任，仅供参考</td>
+  <td style="text-align:right;">61996</td>
+  <td>已归档；仅供历史参考</td>
 </tr>
 </tbody>
 </table>
 
 <h3>统一试跑说明</h3>
 
-<p>各项目下命令是官方 README 的<strong>安装或启动入口，不是已完成业务试跑</strong>；安装可能下载依赖、容器镜像或模型，且需要对应运行环境。global 安装和 <code>latest</code> 可能安装新于下列已查 SHA 的版本；要复现研究版本，应 checkout 该 SHA 并按对应版本源码构建。各平台启动后使用同一份脱敏样题，配置一个本地模型与一个有凭证的远程模型，建立「需求分析 → 组件规范 → 来源核查 → 人工审核」的图，记录模型、费用、耗时和产物。只有看见指定输出、人工审核可操作并完成 Figma 与授权核对，才能称业务合格；故意模拟超时/退回，比较记录与文件是否保存、是否重复执行后才能称恢复合格。目前全部为<strong>源码或文档可见 / 未试跑</strong>。</p>
+<p>各项目下命令是官方 README 的<strong>安装或启动入口，不是已完成业务试跑</strong>；安装可能下载依赖、容器镜像或模型，且需要对应运行环境。global 安装和 <code>latest</code> 可能安装新于下列已查 SHA 的版本；要复现研究版本，应 checkout 该 SHA 并按对应版本源码构建。各平台启动后使用文首同一份虚构样题，配置一个本地模型与一个有凭证的远程模型，建立「需求分析 → 组件规范 → 来源核查 → 人工审核」的图，记录模型、费用、耗时和产物。只有看见指定输出、人工审核可操作并完成 Figma 与授权核对，才能称业务合格；故意模拟超时/退回，比较记录与文件是否保存、是否重复执行后才能称恢复合格。目前全部为<strong>源码或文档可见 / 未试跑</strong>。</p>
 
 <h2>项目图解与操作入口</h2>
 
-<h3>1. LoopForge — 可观察的人工退回与节点重跑</h3>
+<h3>LoopForge — 可观察的人工退回与节点重跑</h3>
 
 <p><a href="https://github.com/Tencent/LoopForge/blob/d648d89a97225a319d6bc458a2bf252781ef7201/README.md">固定版本 README</a>。README 描述本机或服务器 Docker 沙箱、角色、人工门、节点状态和重跑；各模型在提供商或本地执行取决于具体 CLI/配置。可借鉴「角色交接 + 指定步骤退回 + 节点产物」。保存位置、Figma 接入及错误重试幂等性尚待核实。界面：<a href="https://github.com/Tencent/LoopForge">仓库展示</a>；机制示意：</p>
 
@@ -139,9 +230,13 @@ cd LoopForge
 
 <p>输入统一样题；动作：按 README 配置模型与角色并创建包含人工门的 LOOP；初步通过：节点状态及人工门可见，拒绝后节点产物仍可找到；Figma 文件由用户或授权连接器人工核对。</p>
 
-<h3>2. Ekko Studio — 桌面多智能体与可视化编排</h3>
+<h3>Ekko Studio — 桌面多智能体与可视化编排</h3>
 
-<p><a href="https://github.com/EKKOLearnAI/ekko-studio/blob/e173e2137bd76e636bd5bfb58c8fd0f837091d2c/README.md">固定版本 README</a>。桌面或 Web，后端所在机器运行已安装 agent CLI，README 提到 provider、审批门、会话数据库和流程；本地/远程推理取决于配置。截图：<a href="https://github.com/EKKOLearnAI/ekko-studio/blob/e173e2137bd76e636bd5bfb58c8fd0f837091d2c/docs/screenshots/overview/workflow.png">工作流画布</a>。机制示意：</p>
+<p><a href="https://github.com/EKKOLearnAI/ekko-studio/blob/e173e2137bd76e636bd5bfb58c8fd0f837091d2c/README.md">固定版本 README</a>。桌面或 Web，后端所在机器运行已安装 agent CLI，README 提到 provider、审批门、会话数据库和流程；本地/远程推理取决于配置。截图：<a href="https://github.com/EKKOLearnAI/ekko-studio/blob/e173e2137bd76e636bd5bfb58c8fd0f837091d2c/docs/screenshots/overview/workflow.png">工作流画布</a>（官方仓库截图，版本为链接中的固定 SHA；图示为产品展示，非本机试跑）：</p>
+
+<p><img src="https://raw.githubusercontent.com/EKKOLearnAI/ekko-studio/e173e2137bd76e636bd5bfb58c8fd0f837091d2c/docs/screenshots/overview/workflow.png" alt="Ekko Studio 官方工作流画布截图" /></p>
+
+<p>机制示意：</p>
 
 <p><code>桌面 Studio → Agent Catalog → 工作流节点 → 审批 → 生成文件</code></p>
 
@@ -151,7 +246,7 @@ ekko-studio-web start
 
 <p>Node.js 23+。输入统一样题；动作：配置本地和远程 provider，创建三个不同角色节点；初步通过：节点各自产生可区分的输出并可追踪；跨节点恢复待单独测试。</p>
 
-<h3>3. Langflow — 可视化多智能体工作流</h3>
+<h3>Langflow — 可视化多智能体工作流</h3>
 
 <p><a href="https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/README.md">固定版本 README</a>。有 Desktop、Python 和 Docker 方式，README 宣称可视化、多 agent 和模型整合；推理位置依模型提供者而变。可借用节点结构和模型连接，持久化与重试待核实。机制示意：</p>
 
@@ -163,7 +258,7 @@ uv run langflow run
 
 <p>Python 3.11–3.14 与 uv；应先准备独立 Python 虚拟环境。输入统一样题，配置本地和远程模型与两个 agent；通过：界面和两个节点输出可见；切断模型后的恢复须另测。</p>
 
-<h3>4. Dify — 视觉工作流和可观察性</h3>
+<h3>Dify — 视觉工作流和可观察性</h3>
 
 <p><a href="https://github.com/langgenius/dify/blob/1e17da8bd1b4d160431a9d9cee933c7acf0b91d5/README.md">固定版本 README</a>。Docker Compose 自部署，支持外部和自部署模型以及可视化工作流；实际数据、执行记录位置以部署配置为准。Dify Open Source License 有附加条件，商业化前应核对。<a href="https://docs.dify.ai/getting-started/install-self-hosted">部署指南</a>。机制示意：</p>
 
@@ -176,7 +271,7 @@ cp .env.example .env
 
 <p>按 README 生成并设置 <code>DIFY_AGENT_LOCAL_SANDBOX_AUTH_TOKEN</code>，再执行 <code>docker compose up -d</code> 并访问 http://localhost/install。输入统一样题，配置模型和多个节点；通过：测试执行记录及组件规范输出可见；人工退回和持久化须另测。</p>
 
-<h3>5. n8n — 集成与人工批准</h3>
+<h3>n8n — 集成与人工批准</h3>
 
 <p><a href="https://github.com/n8n-io/n8n/blob/62f9362faa80d5e1bc160641f6c78eebc75050ef/README.md">固定版本 README</a>。Docker 自部署，README 提到多步骤工作流、人工审批；其许可证并非标准开源 MIT，<a href="https://github.com/n8n-io/n8n/blob/master/LICENSE.md">Sustainable Use License</a> 对某些商业模式有约束。机制示意：</p>
 
@@ -188,7 +283,7 @@ docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n
 
 <p>访问 http://localhost:5678 。输入统一样题，创建节点并配置模型；通过：可见执行记录与审批节点；被拒后产物保留和避免重复需单独验证。</p>
 
-<h3>6. Cline — 文件修改审阅与模型连接</h3>
+<h3>Cline — 文件修改审阅与模型连接</h3>
 
 <p><a href="https://github.com/cline/cline/blob/e75f316da78292d15add2865b89eec8503f24b55/README.md">固定版本 README</a>。CLI、IDE 与桌面可用，支持 Ollama、远程 API、人工批准和 checkpoint；可借鉴文件 diff 与可回退；Figma 生成能力必须另外连接并检验。机制示意：</p>
 
@@ -200,7 +295,7 @@ cline
 
 <p>输入统一样题，在独立工作目录授权其生成组件规范；通过：生成的文件、模型设置与审批记录可见；checkpoint 只说明项目声称可回退，不能推断任意失败都可无重复恢复。</p>
 
-<h3>7. Flowise — 可视化 agent 画布</h3>
+<h3>Flowise — 可视化 agent 画布</h3>
 
 <p><a href="https://github.com/FlowiseAI/Flowise/blob/9291856d1ea4a4ceea9f8fef8ce14f4f6c81e8eb/README.md">固定版本 README</a>。Node.js 或 Docker 自托管；README 提供可视化 AI Agent 开发入口；模型配置、数据存储和错误恢复以实际配置验证。许可证核对根文件和各子模块。机制示意：</p>
 
@@ -212,7 +307,7 @@ npx flowise start
 
 <p>Node.js 20+，访问 http://localhost:3000。输入统一样题并建立工作流，通过：草案及对应节点执行可见；模型路由、人工退回须另测。</p>
 
-<h3>8. AnythingLLM — 本地优先文档与模型管理</h3>
+<h3>AnythingLLM — 本地优先文档与模型管理</h3>
 
 <p><a href="https://github.com/Mintplex-Labs/anything-llm/blob/53ac2230e3c7d90cc66c7cb31a61bab70862bda9/README.md">固定版本 README</a>。官方提供桌面应用，README 明示可接入 Ollama 和云模型；默认本地运行不等于启用远程服务时数据仍留在本机。适合样本知识库和规范草拟；多 agent 路由与恢复待核实。机制示意：</p>
 
@@ -220,7 +315,7 @@ npx flowise start
 
 <p>安装入口：<a href="https://anythingllm.com/download">桌面客户端下载</a>；官方仓库未在本次核查中提供适合 macOS 的无需额外安装条件的单行启动命令。安装后输入统一样题并切换两种模型；通过：输出及所选提供者可见；文件交接与故障恢复待测。</p>
 
-<h3>9. ComfyUI — 素材生成与工作流复用</h3>
+<h3>ComfyUI — 素材生成与工作流复用</h3>
 
 <p><a href="https://github.com/Comfy-Org/ComfyUI/blob/6fe8a34635f29664a0e2b12cc135c4426fe24dda/README.md">固定版本 README</a>。本地 Desktop 或云运行，节点工作流支持 JSON 保存、队列和局部重执行；它能制作视觉素材，但图片不等于可编辑 Figma 组件。各模型权利须另查。机制示意：</p>
 
@@ -232,7 +327,7 @@ comfy install
 
 <p>遵循提示配置依赖与硬件；或使用<a href="https://www.comfy.org/download">官方桌面安装</a>。输入统一样题中的风格描述；通过：能生成图片并保存工作流 JSON。组件状态与可商用性仍须人工处理。</p>
 
-<h3>10. AutoGen Studio — 多智能体原型，已归档</h3>
+<h3>AutoGen Studio — 多智能体原型，已归档</h3>
 
 <p><a href="https://github.com/microsoft/autogen/blob/8390985108cb1e3881f5f7297765758d8ad2540c/README.md">固定版本 README</a>。README 说明 Studio 用于原型且项目已归档，建议新项目使用 <a href="https://github.com/microsoft/agent-framework">Microsoft Agent Framework</a>。仓库文档为 CC BY 4.0，代码为 MIT，分别核对；不应把它作为新生产系统首选。机制示意：</p>
 
@@ -254,7 +349,7 @@ autogenstudio ui --port 8080 --appdir ./my-app
 
 <p>建议优先移植的机制：<strong>可见的人工门、按节点退回并保留已有产物</strong>。这是 LoopForge README 描述的产品设计思路；实际无重复执行、可追溯及与 Figma 集成还需测试。</p>
 
-<h2>前三名的本机启动预检（2026-12-13）</h2>
+<h2>前列项目的本机启动预检（2026-12-13）</h2>
 
 <p>预检设备为 macOS arm64。以下为<strong>依赖和安装预检，不是项目业务实测通过</strong>，也没有验证任何 Figma 组件交付、跨模型接力或异常恢复。</p>
 
@@ -267,6 +362,11 @@ autogenstudio ui --port 8080 --appdir ./my-app
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td>LibreChat</td>
+  <td>依赖 Docker Compose；本机 Docker daemon 当前不可连接。</td>
+  <td>未启动，不能验证模型、子代理交接或恢复。</td>
+</tr>
 <tr>
   <td>LoopForge</td>
   <td>Docker CLI 29.5.3；<code>docker compose</code> 子命令不可用；单独的 <code>docker-compose</code> 是 5.5.1；<code>docker info</code> 无法连接当前 Colima socket。</td>
@@ -286,4 +386,186 @@ autogenstudio ui --port 8080 --appdir ./my-app
 </table>
 
 <p>已有本地 Ollama 检测到 <code>qwen3:4b</code>；另一次单模型基线运行约 57.38 秒，在 700 token 上限被截断、未达到交付标准。该基线不属于以上三个项目试跑，也不能推断这些项目的效果。当前没有远程模型凭证及接力结果的试跑证据。</p>
+
+<h2>其他十个候选：官方资料与机制示意</h2>
+
+<p>以下项目按用途分组列出，实际排名见上方总表。</p>
+
+<h3>LobeHub：将文档规范和任务委派给不同 agent</h3>
+
+<p>证据：<a href="https://github.com/lobehub/lobehub/blob/d26e2b6d9dea4cc11107a317eea5d36f6d98ca2a/README.md">固定 SHA README</a>；<a href="https://lobehub.com/docs/usage/agent/agent-team">Agent Team 官方文档</a>。README 的文档索引列出顺序、并行、迭代或辩论式协作、任务状态和本地/云模型服务商。它是可自托管服务，是否外发数据取决于实际 provider 配置。可借鉴将「状态设计、规范撰写、反方审核」分给不同角色，并显示任务状态。自动路由、执行轨迹、重启恢复和 Figma 接口都没有实测。<a href="https://github.com/lobehub/lobehub/blob/d26e2b6d9dea4cc11107a317eea5d36f6d98ca2a/LICENSE">许可证和商业用途需核对</a>。</p>
+
+<p>机制示意：<code>需求与素材 → Agent Team（规范 / 审核）→ 任务状态 → 人工确认 → 交付草稿</code></p>
+
+<p>启动方式：按固定 README 的 Docker Compose 快速开始，在 Docker 就绪的机器上执行：</p>
+
+<pre><code>mkdir lobehub &amp;&amp; cd lobehub
+curl -fsSL https://lobe.li/setup.sh -o setup.sh
+# 阅读 setup.sh 后再执行
+bash setup.sh -l en
+docker compose up -d
+</code></pre>
+
+<p>访问 http://localhost:3210。脚本来源为项目的安装入口，实际执行前应阅读脚本；动态脚本和镜像不固定在上述 SHA。输入统一样题并配置本地和远程 provider；初步通过条件：各角色输出和任务状态可见，模型来源明确；用故障注入另验恢复与重复执行。</p>
+
+<h3>LangGraph：需要自己编程的状态与恢复框架</h3>
+
+<p>证据：<a href="https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/README.md">固定 SHA README</a>；<a href="https://docs.langchain.com/oss/python/langgraph/durable-execution">持久执行文档</a>；<a href="https://docs.langchain.com/oss/python/langgraph/interrupts">人工中断文档</a>。README 介绍持久执行、状态和人工介入；实际恢复要求正确配置 checkpointer、线程 ID 和副作用处理，不能把这些描述视为任意工作流自动避免重复。框架在哪运行取决于部署，推理位置由所接模型决定；适合实现组件包状态机，而非无需编程的桌面工作台。MIT 见固定版本仓库。</p>
+
+<p>机制示意：<code>样题 → 规范节点 → checkpoint → 审核节点 → 暂停 / 继续 → 输出文件</code></p>
+
+<p>以下为可复制的<strong>无模型最小框架启动检查</strong>，不代表统一样题通过。需要 Python、网络：</p>
+
+<pre><code>python3 -m venv .venv-langgraph
+. .venv-langgraph/bin/activate
+pip install -U langgraph
+python - &lt;&lt;'PY'
+from typing import TypedDict
+from langgraph.graph import StateGraph, START, END
+class S(TypedDict):
+    task: str
+    result: str
+builder = StateGraph(S)
+def draft(s):
+    return {"result": "待设计状态：默认、禁用、焦点；任务：" + s["task"]}
+builder.add_node("draft", draft)
+builder.add_edge(START, "draft")
+builder.add_edge("draft", END)
+print(builder.compile().invoke({"task": "游戏音量组件"}))
+PY
+</code></pre>
+
+<p>通过条件仅为打印包含音量组件的状态；要完成样题，还需配置模型、人工节点、持久化和 Figma 的可编辑产物，并实际测断点与重复调用。</p>
+
+<h3>CrewAI：以角色、任务和交接编排工作</h3>
+
+<p>证据：<a href="https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/README.md">固定 SHA README</a>；<a href="https://docs.crewai.com/en/concepts/processes">工作流与流程文档</a>。README 讲述 agent 角色、任务及顺序/层级流程；用它把规范设计和质量审核拆成角色可借鉴，但并不直接生成 Figma 组件。Python 需要 &gt;=3.10 且 &lt;3.14；MIT。模型支持、人工审批与持久化以实际配置核对。</p>
+
+<p>机制示意：<code>样题 → 设计 Agent → 规范 Task → 审核 Agent → 人工验收</code></p>
+
+<p>按官方创建脚手架；需安装 uv 且 Python 版本满足要求：</p>
+
+<pre><code>uv tool install crewai
+crewai create crew game_ux_pack
+cd game_ux_pack
+crewai install
+crewai run
+</code></pre>
+
+<p>首次运行可能要求创建或配置模型 API 凭证、拉取依赖；默认示例也并非用户样题。输入统一样题应按照生成目录中的配置与官方说明设置角色和任务。通过条件：能够显示各角色输出、说明调用模型，并人工检查状态与来源清单；失败恢复、远程与本地切换单独验证。</p>
+
+<h3>Open WebUI：本地与远程模型统一入口</h3>
+
+<p>证据：<a href="https://github.com/open-webui/open-webui/blob/f8e9e6cef585b4bb83029d717ac4bef47ddb2a28/README.md">固定 SHA README</a>；<a href="https://docs.openwebui.com/features/open-terminal/agents">agent 接入文档</a>。支持自托管，可连接本地 Ollama 和云端兼容 API，README 提及通过 ACP 接 agent；推理实际位置由所选提供者决定。适合样题单模型基线和模型切换，不能据此推断自动选模型或多 agent 工作流已经实现。当前许可证不是 GitHub 标准 SPDX 识别结果，发行及商业化前需逐条核对 <a href="https://github.com/open-webui/open-webui/blob/f8e9e6cef585b4bb83029d717ac4bef47ddb2a28/LICENSE">LICENSE</a>。</p>
+
+<p>机制示意：<code>本地浏览器 → Open WebUI → 本地 Ollama / 远程 API → 规范草案</code></p>
+
+<p>以下以 Python 3.12、独立目录为例；仍会下载软件依赖，不锁定上述 README 版本：</p>
+
+<pre><code>python3.12 -m venv .venv-openwebui
+. .venv-openwebui/bin/activate
+pip install open-webui
+DATA_DIR="$PWD/openwebui-data" open-webui serve
+</code></pre>
+
+<p>访问 http://localhost:8080，配置 provider 后输入统一样题；通过条件：显示已选模型与规范草稿。多个 agent 的交接、人工退回、持久化与可编辑 Figma 产物均待另行验证。</p>
+
+<h3>comfyui-mcp：用智能体操作视觉生成图</h3>
+
+<p>证据：<a href="https://github.com/artokun/comfyui-mcp/blob/f1ed0484a573814207c077b33a83b5660c636583/README.md">固定 SHA README</a>。项目以 MCP 控制本地或远程 ComfyUI 工作流，描述支持本地 Ollama 与云模型，前提是另行安装并启动 ComfyUI。可借用素材生成与工作流编排能力；生成的位图不是 Figma 中可编辑的组件。素材、模型权利单独核查，人工节点回退与失败恢复待测。MIT，具体嵌入的模型、节点另审许可证。</p>
+
+<p>机制示意：<code>组件视觉描述 → MCP 客户端 → ComfyUI 节点图 → 图片 → 人工设计/组件化</code></p>
+
+<p>在 Node.js 22.14+（22.x）或 24+ 与 ComfyUI 已安装、服务运行后；本机 Node 22.12 不满足该要求，启动一个监听本机的 MCP 服务：</p>
+
+<pre><code>npx -y comfyui-mcp@latest --http
+</code></pre>
+
+<p>README 说明默认地址为 http://127.0.0.1:9100/mcp；该命令仅启动接口，还需要兼容 MCP 的客户端连接及独立模型。样题输入风格描述；初步通过：可连接、生成文件并记录模型与许可证；状态组件、跨 agent 与恢复不在该检查内。</p>
+
+<h2>LibreChat</h2>
+
+<ul>
+<li><a href="https://github.com/LibreChat-AI/LibreChat/blob/bb784041205eae78eeb96060e8bd9ef45b3cb63a/README.md">固定版本 README</a>；<a href="https://github.com/LibreChat-AI/LibreChat/blob/bb784041205eae78eeb96060e8bd9ef45b3cb63a/LICENSE">MIT 许可证</a>。</li>
+<li><strong>机制示意</strong>：<code>本机浏览器 → LibreChat 服务 → 选 Ollama 或远程 API → Agent / 子 Agent → 规格草稿 → 人工校验</code>。官方 README 称支持多个本地和远程模型、自定义端点、代理和子代理、OpenTelemetry、可恢复流；不同特性有实验属性，具体版本配置另核实。服务自托管，本地推理由 Ollama 等服务提供；云 API 的数据发送到所选远程供应商。存储位置视数据库、文件存储与配置而定，不能笼统承诺所有内容都留本地。</li>
+<li><strong>可借鉴</strong>：先让一个 Agent 生成四类组件的 16 个状态规格，再配置第二个 Agent 查状态缺口和无障碍风险。与 Figma 集成和交付仍需单独建立。</li>
+<li><strong>复现入口</strong>：Docker Desktop 已运行；在空目录执行：</li>
+</ul>
+
+<pre><code>git clone https://github.com/LibreChat-AI/LibreChat.git
+cd LibreChat
+cp .env.example .env
+docker compose up -d
+</code></pre>
+
+<p>访问 <code>http://localhost:3080</code>，建立账户并按<a href="https://www.librechat.ai/docs/quick_start/local_setup">官方本机指南</a>配置模型，输入统一样题。<strong>通过条件</strong>：界面可返回四组件 × 四状态，并能导出文字；随后单独在设计工具实现与验收。<strong>未验证</strong>：模型自动选择、子代理实际交接、超时后无重复恢复、Figma 生成。</p>
+
+<h2>OpenHands Agent Canvas</h2>
+
+<ul>
+<li><a href="https://github.com/OpenHands/OpenHands/blob/720355c9b4bab9f5b9ffad5f133d886819f193c8/README.md">固定版本 README</a>；<a href="https://github.com/OpenHands/OpenHands/blob/720355c9b4bab9f5b9ffad5f133d886819f193c8/LICENSE">MIT 许可证</a>。</li>
+<li><strong>机制示意</strong>：<code>浏览器控制台 → 选择本地 / 容器 / 远程 Agent 后端 → 代码代理写规格或原型 → 检查 / 人工审核</code>。官方 README 将其定位为自托管开发者控制台，支持多个 agent backend 和自动化；运行方式决定代理访问权限、文件位置和远程模型数据去向。</li>
+<li><strong>可借鉴</strong>：让代码代理生成可编辑 SVG 或前端组件原型及测试清单，人工检查四种状态；这不等同于直接生成原生 Figma 组件。</li>
+<li><strong>复现入口</strong>：在<strong>专门用于试验的隔离工作区</strong>运行官方容器示例；请先把 shell 变量设置为你愿意让代理读写的空目录，Docker 必需：</li>
+</ul>
+
+<pre><code>mkdir -p "$PWD/openhands-demo"
+PROJECTS_PATH="$PWD/openhands-demo"
+docker run -it --rm \
+  -p 127.0.0.1:8000:8000 \
+  -e AGENT_CANVAS_ALLOW_LAN_SESSION_KEY=true \
+  -v openhands-state:/home/openhands/.openhands \
+  -v "${PROJECTS_PATH}:/projects" \
+  ghcr.io/openhands/agent-canvas:1.54.0
+</code></pre>
+
+<p>访问 <code>http://localhost:8000/canvas</code>，配置有权限使用的模型并输入统一样题。<strong>通过条件</strong>：独立工作区出现草稿和状态检查记录。<strong>未验证</strong>：本地/云代理交接、超时恢复、真实设计工具导入与重复执行去重。官方特别提醒无沙箱运行会授予主机文件访问权限。</p>
+
+<h2>Agent Zero</h2>
+
+<ul>
+<li><a href="https://github.com/agent0ai/agent-zero/blob/a6e41ca5330af21371f15fc62798f09f0393eedb/README.md">固定版本 README</a>；<a href="https://github.com/agent0ai/agent-zero/blob/a6e41ca5330af21371f15fc62798f09f0393eedb/LICENSE">MIT 许可证</a>。</li>
+<li><strong>机制示意</strong>：<code>浏览器 → Agent Zero 容器 → 文件 / 浏览器 / 模型 → 规格草稿 → 人工验收</code>。官方说明可使用本地模型服务器或远程供应商；容器数据卷保存工作区，所选远程模型依然接收输入。README 展示代理的计算机操作及协作思路；未据此断言具体任务交接、模型路由或恢复成功。</li>
+<li><strong>可借鉴</strong>：在隔离工作区，让代理把样题拆成状态表和验收清单；可编辑的设计文件还需连接实际设计工具和人工检查。</li>
+<li><strong>复现入口</strong>：安装并启动 Docker 后执行；镜像为浮动标签，未锁定：</li>
+</ul>
+
+<pre><code>docker run -d -p 127.0.0.1:5080:80 -v a0_usr:/a0/usr agent0ai/agent-zero
+</code></pre>
+
+<p>访问 <code>http://localhost:5080</code>，按界面配置授权的模型，输入统一样题。<strong>通过条件</strong>：返回并保存 4 类组件、各 4 状态的规格。<strong>待验证</strong>：多代理交接、断点恢复、Figma 原生文件和实际费用。代理可执行计算机操作，需限制工作区及外部连接权限。</p>
+
+<h2>Haystack</h2>
+
+<ul>
+<li><a href="https://github.com/deepset-ai/haystack/blob/ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72/README.md">固定版本 README</a>；<a href="https://github.com/deepset-ai/haystack/blob/ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72/LICENSE">Apache 2.0 许可证</a>。</li>
+<li><strong>机制示意</strong>：<code>Python 输入 → 条件路由 / 检索 → 模型生成 → 检验组件 → 人工审阅</code>。官方 README 说明支持管线、工具、agent、云端及本地模型；本体为 Python 框架，不是完整桌面客户端。自带匿名组件使用遥测，可依照<a href="https://docs.haystack.deepset.ai/docs/telemetry">官方说明</a>设置；推理数据位置取决于所选端点。</li>
+<li><strong>可借鉴</strong>：把输入、状态检查和质量报告做成可复用管线，但须自己实现设计软件连接和保存恢复逻辑。</li>
+<li><strong>复现入口</strong>：在新目录新建虚拟环境并安装；以下仅验证框架的<strong>无模型管线</strong>，不能证明 AI 设计能力：</li>
+</ul>
+
+<pre><code>python3 -m venv .venv
+source .venv/bin/activate
+pip install haystack-ai
+python -c 'from haystack import Pipeline; print(Pipeline())'
+</code></pre>
+
+<p><strong>通过条件</strong>：命令能打印空管线。要验证统一样题，还需按官方文档接入有权使用的模型、实现生成节点，实际检查 16 状态与可编辑交付物。<strong>未验证</strong>：本地/远程模型混合、多代理交接、超时恢复、Figma 集成。</p>
+
+<h2>Semantic Kernel</h2>
+
+<ul>
+<li><a href="https://github.com/microsoft/semantic-kernel/blob/6a592c298bfb1d6ea46e9ad485bc53ac874c83b8/README.md">固定版本 README</a>；<a href="https://github.com/microsoft/semantic-kernel/blob/6a592c298bfb1d6ea46e9ad485bc53ac874c83b8/LICENSE">MIT 许可证</a>。官方首页提示后继为 Microsoft Agent Framework，实际选型应优先评估迁移方向和维护政策。</li>
+<li><strong>机制示意</strong>：<code>Python/.NET 程序 → 模型连接器 → 代理与插件 → 状态规格 → 人工验收</code>。README 称支持本地 Ollama 和远程模型、多代理及 MCP；它是开发 SDK，需另建界面、任务状态和文件持久化。</li>
+<li><strong>可借鉴</strong>：把授权检查和状态覆盖检查包装为可复用插件；外部连接器、密钥、模型与存储由开发者配置。</li>
+<li><strong>复现入口</strong>：在新目录虚拟环境中运行以下无凭证导入检查；安装包版本浮动：</li>
+</ul>
+
+<pre><code>python3 -m venv .venv
+source .venv/bin/activate
+pip install semantic-kernel
+python -c 'import semantic_kernel; print("Semantic Kernel 导入成功")'
+</code></pre>
+
+<p><strong>通过条件</strong>：输出导入成功。要运行统一样题，仍需配置受支持模型及代理脚本，并实际检查四类组件 16 状态。<strong>未验证</strong>：多代理交接、失败恢复、Figma 交付和可视化客户端。</p>
 </main><footer>资料时间 2026-12-13；实际能力、资格和政策请按最新资料核查。</footer></body></html>

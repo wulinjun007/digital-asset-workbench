@@ -1,55 +1,105 @@
 {
-  "description": "2026-12-13：仅基于官方 README 的主观初筛，满分按业务 40 / 协同 30 / 追踪 20 / 维护许可 10 分。各工具的业务样题、交接及恢复均未验证。",
+  "description": "2026-12-13：20 个候选按官方文档主观初筛，分项满分为业务 40 / 协同 30 / 追踪 20 / 维护许可 10；Stars 仅作同分参考。所有业务样题与恢复能力均未实测通过。",
   "projects": [
     {
       "name": "LoopForge",
       "url": "https://github.com/Tencent/LoopForge",
-      "summary": "78 / 100 · 角色分工、人工门与节点重跑；仅文档可见，Figma 集成待核验。"
+      "summary": "78 / 100 · 人工门和节点重跑；设计工具集成待证；文档可见，未试跑。"
+    },
+    {
+      "name": "LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "summary": "76 / 100 · 自托管模型与代理入口；Figma 待接；文档可见，未试跑。"
     },
     {
       "name": "Ekko Studio",
       "url": "https://github.com/EKKOLearnAI/ekko-studio",
-      "summary": "76 / 100 · 桌面与 Web 工作台；模型交接和故障恢复待核验。"
+      "summary": "76 / 100 · 桌面多代理；本机 Node 版本不满足；文档可见，未试跑。"
     },
     {
       "name": "Langflow",
       "url": "https://github.com/langflow-ai/langflow",
-      "summary": "75 / 100 · 可视化节点与模型集成；业务样题及恢复待核验。"
+      "summary": "75 / 100 · 可视化工作流；故障恢复待验；文档可见，未试跑。"
+    },
+    {
+      "name": "LangGraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "summary": "74 / 100 · 状态与持久化框架；需编程；文档可见，未试跑。"
     },
     {
       "name": "Dify",
       "url": "https://github.com/langgenius/dify",
-      "summary": "73 / 100 · 自部署工作流；商用附加许可条件须核查。"
+      "summary": "73 / 100 · 可视化工作流；商用附加条件需核对；文档可见，未试跑。"
     },
     {
       "name": "n8n",
       "url": "https://github.com/n8n-io/n8n",
-      "summary": "71 / 100 · 自动化与人工审批；Sustainable Use License 有使用限制。"
+      "summary": "71 / 100 · 自动化与人工审批；许可限制需核对；文档可见，未试跑。"
+    },
+    {
+      "name": "OpenHands Agent Canvas",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "summary": "71 / 100 · 代码代理；容器访问范围需隔离；文档可见，未试跑。"
+    },
+    {
+      "name": "LobeHub",
+      "url": "https://github.com/lobehub/lobehub",
+      "summary": "71 / 100 · 多代理协作；Figma 交付待测；文档可见，未试跑。"
     },
     {
       "name": "Cline",
       "url": "https://github.com/cline/cline",
-      "summary": "71 / 100 · IDE 内模型辅助和人工审阅；Figma 连接待核验。"
+      "summary": "71 / 100 · 模型辅助编码与人工审阅；Figma 待接；文档可见，未试跑。"
+    },
+    {
+      "name": "CrewAI",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "summary": "69 / 100 · 角色与任务框架；非现成设计工作台；文档可见，未试跑。"
     },
     {
       "name": "Flowise",
       "url": "https://github.com/FlowiseAI/Flowise",
-      "summary": "69 / 100 · 可视化 AI 节点；交接与故障恢复待核验。"
+      "summary": "69 / 100 · 可视化流程；模型交接待测；文档可见，未试跑。"
+    },
+    {
+      "name": "Agent Zero",
+      "url": "https://github.com/agent0ai/agent-zero",
+      "summary": "69 / 100 · 自托管代理；文件访问权限需限制；文档可见，未试跑。"
     },
     {
       "name": "AnythingLLM",
       "url": "https://github.com/Mintplex-Labs/anything-llm",
-      "summary": "67 / 100 · 桌面知识库与模型选择；跨代理恢复待核验。"
+      "summary": "67 / 100 · 桌面模型入口；多代理恢复待测；文档可见，未试跑。"
+    },
+    {
+      "name": "Haystack",
+      "url": "https://github.com/deepset-ai/haystack",
+      "summary": "67 / 100 · 模型与处理管线框架；需开发；文档可见，未试跑。"
     },
     {
       "name": "ComfyUI",
       "url": "https://github.com/Comfy-Org/ComfyUI",
-      "summary": "65 / 100 · 适于视觉生成与节点复用；图片不等于 Figma 可编辑组件。"
+      "summary": "65 / 100 · 视觉素材；图片不是可编辑组件；文档可见，未试跑。"
+    },
+    {
+      "name": "Open WebUI",
+      "url": "https://github.com/open-webui/open-webui",
+      "summary": "64 / 100 · 本地与云模型入口；自动交接待测；文档可见，未试跑。"
+    },
+    {
+      "name": "comfyui-mcp",
+      "url": "https://github.com/artokun/comfyui-mcp",
+      "summary": "64 / 100 · 连接 ComfyUI；需另有模型和客户端；文档可见，未试跑。"
+    },
+    {
+      "name": "Semantic Kernel",
+      "url": "https://github.com/microsoft/semantic-kernel",
+      "summary": "63 / 100 · 多代理 SDK；后继方向需评估；文档可见，未试跑。"
     },
     {
       "name": "AutoGen Studio",
       "url": "https://github.com/microsoft/autogen",
-      "summary": "58 / 100 · 历史多代理原型参考；仓库已归档，生产应用应评估后继方案。"
+      "summary": "58 / 100 · 已归档；仅供历史参考；文档可见，未试跑。"
     }
   ]
 }
