@@ -1,0 +1,55 @@
+{
+  "description": "2026-12-13：仅基于官方 README 的主观初筛，满分按业务 40 / 协同 30 / 追踪 20 / 维护许可 10 分。各工具的业务样题、交接及恢复均未验证。",
+  "projects": [
+    {
+      "name": "LoopForge",
+      "url": "https://github.com/Tencent/LoopForge",
+      "summary": "78 / 100 · 角色分工、人工门与节点重跑；仅文档可见，Figma 集成待核验。"
+    },
+    {
+      "name": "Ekko Studio",
+      "url": "https://github.com/EKKOLearnAI/ekko-studio",
+      "summary": "76 / 100 · 桌面与 Web 工作台；模型交接和故障恢复待核验。"
+    },
+    {
+      "name": "Langflow",
+      "url": "https://github.com/langflow-ai/langflow",
+      "summary": "75 / 100 · 可视化节点与模型集成；业务样题及恢复待核验。"
+    },
+    {
+      "name": "Dify",
+      "url": "https://github.com/langgenius/dify",
+      "summary": "73 / 100 · 自部署工作流；商用附加许可条件须核查。"
+    },
+    {
+      "name": "n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "summary": "71 / 100 · 自动化与人工审批；Sustainable Use License 有使用限制。"
+    },
+    {
+      "name": "Cline",
+      "url": "https://github.com/cline/cline",
+      "summary": "71 / 100 · IDE 内模型辅助和人工审阅；Figma 连接待核验。"
+    },
+    {
+      "name": "Flowise",
+      "url": "https://github.com/FlowiseAI/Flowise",
+      "summary": "69 / 100 · 可视化 AI 节点；交接与故障恢复待核验。"
+    },
+    {
+      "name": "AnythingLLM",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "summary": "67 / 100 · 桌面知识库与模型选择；跨代理恢复待核验。"
+    },
+    {
+      "name": "ComfyUI",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "summary": "65 / 100 · 适于视觉生成与节点复用；图片不等于 Figma 可编辑组件。"
+    },
+    {
+      "name": "AutoGen Studio",
+      "url": "https://github.com/microsoft/autogen",
+      "summary": "58 / 100 · 历史多代理原型参考；仓库已归档，生产应用应评估后继方案。"
+    }
+  ]
+}
